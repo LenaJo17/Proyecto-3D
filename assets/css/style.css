@@ -1,0 +1,34 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    overflow-x: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* El lienzo 3D se adapta dinámicamente */
+#canvas-container {
+    min-height: 70vh;
+    outline: none;
+    cursor: grab;
+}
+
+#canvas-container:active {
+    cursor: grabbing;
+}
+
+/* Rediseño estilizado para el botón de VR nativo de Three.js abajo en el centro */
+#VRButton {
+    bottom: 80px !important; /* Subido un poco para no chocar con el footer */
+    background: #ffc107 !important; /* Color amarillo de Bootstrap warning */
+    color: #000 !important;
+    border: none !important;
+    border-radius: 4px !important;
+    font-weight: bold !important;
+    padding: 10px 20px !important;
+    transition: background 0.3s ease !important;
+    box-shadow: 0px 4px 15px rgba(255, 193, 7, 0.4) !important;
+}
+
+#VRButton:hover {
+    background: #e0a800 !important;
+}
